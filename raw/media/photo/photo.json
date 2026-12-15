@@ -24,5 +24,13 @@
         "src": "https://images.pexels.com/photos/31141325/pexels-photo-31141325.jpeg",
         "description": "A serene frosty field under a misty winter sky. Perfect for seasonal or nature themes.",
         "tags": []
+    },
+    {
+        "format": "photo",
+        "slug": "mountains-in-fog-on-sunset",
+        "title": "mountains in fog on sunset",
+        "src": "https://images.pexels.com/photos/15277972/pexels-photo-15277972.jpeg",
+        "description": "A breathtaking view of a foggy mountain range under a misty evening sky.",
+        "tags": []
     }
 ]
