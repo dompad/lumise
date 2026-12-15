@@ -14,5 +14,15 @@
         "src": "https://images.pexels.com/photos/29147679/pexels-photo-29147679.jpeg",
         "description": "Captivating view of serene sand dunes with textured patterns under a clear sky.",
         "tags": []
+    },
+    {
+        "format": "photo",
+        "slug": "sweeping-sand-dunes-in-desert-landscape",
+        "title": "sweeping sand dunes in desert landscape",
+        "src": "https://images.pexels.com/photos/29147679/pexels-photo-29147679.jpeg",
+        "description": "Captivating view of serene sand dunes with textured patterns under a clear sky.",
+        "tags": [
+            ""
+        ]
     }
 ]
