@@ -1,0 +1,15 @@
+[css-font-family="Brush Script MT"] { font-family: "Brush Script MT"; }
+
+[css-font-size="60px"] { font-size: 60px; }
+
+[css-line-height="50px"] { line-height: 50px; }
+
+[css-margin-right="auto"] { margin-right: auto; }
+
+[css-padding="0 10px"] { padding: 0px 10px; }
+
+[css-padding="10px 20px"] { padding: 10px 20px; }
+
+@media screen and (max-width: 480px) {
+  [css-dw480px-font-size="36px"] { font-size: 36px; }
+}
