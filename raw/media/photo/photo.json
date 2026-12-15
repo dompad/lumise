@@ -6,5 +6,13 @@
         "src": "https://images.pexels.com/photos/4231781/pexels-photo-4231781.jpeg",
         "description": "Idyllic forest scene with a clear river flowing under a summer sky.",
         "tags": []
+    },
+    {
+        "format": "photo",
+        "slug": "sweep-sand-dunes-in-desert-landscape",
+        "title": "sweep sand dunes in desert landscape",
+        "src": "https://images.pexels.com/photos/29147679/pexels-photo-29147679.jpeg",
+        "description": "Captivating view of serene sand dunes with textured patterns under a clear sky.",
+        "tags": []
     }
 ]
