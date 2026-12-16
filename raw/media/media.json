@@ -32,5 +32,13 @@
         "src": "https://images.pexels.com/photos/15277972/pexels-photo-15277972.jpeg",
         "description": "A breathtaking view of a foggy mountain range under a misty evening sky.",
         "tags": []
+    },
+    {
+        "format": "photo",
+        "slug": "serene-lake-view-in-ngawa-tibetan-prefecture",
+        "title": "serene lake view in ngawa tibetan prefecture",
+        "src": "https://images.pexels.com/photos/34021102/pexels-photo-34021102.jpeg",
+        "description": "Tranquil lake and misty mountains in Ngawa Prefecture, China",
+        "tags": []
     }
 ]
